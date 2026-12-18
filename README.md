@@ -133,12 +133,12 @@ The A8xx recipe above plus the A722 entry, in one driver that runs on every Adre
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`b5fa528`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b5fa528e7454ef627760bf24ade1743848e88271) |
+| **Commit** | [`e174899`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e174899d8026b3993e9e5c345e145e42b8d05f41) |
 | **Commit date** | 2026-12-18 |
-| **Commit title** | etnaviv/layout: Add BGRA vertex fetch for B8G8R8A8_UNORM |
+| **Commit title** | jay: account for EOT registers in preload demand |
 | **Build date** | 20261218 |
 | **Downloads** | X11 / AdrenoTools: 5 ZIPs · Bannerlator Wayland: 5 ZIPs · Linux runtime: 5 ZIPs |
-| **Release** | [v27.0.0-20261218](https://github.com/sad25kag/Banners-Turnip/releases/tag/v27.0.0-20261218) |
+| **Release** | [v27.0.0-20261218-r2](https://github.com/sad25kag/Banners-Turnip/releases/tag/v27.0.0-20261218-r2) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -148,6 +148,7 @@ The A8xx recipe above plus the A722 entry, in one driver that runs on every Adre
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261218-r2](https://github.com/sad25kag/Banners-Turnip/releases/tag/v27.0.0-20261218-r2) | 2026-12-18 | [`e174899`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e174899d8026b3993e9e5c345e145e42b8d05f41) | jay: account for EOT registers in preload demand | Vulkan 1.4.370 |
 | [v27.0.0-20261218](https://github.com/sad25kag/Banners-Turnip/releases/tag/v27.0.0-20261218) | 2026-12-18 | [`b5fa528`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b5fa528e7454ef627760bf24ade1743848e88271) | etnaviv/layout: Add BGRA vertex fetch for B8G8R8A8_UNORM | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
